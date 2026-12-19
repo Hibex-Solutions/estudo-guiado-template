@@ -1,29 +1,25 @@
-schema: spec-driven
-
-context: |
-  Language: Portuguese (pt-BR)
-  All artifacts must be written in Portuguese (pt-BR).
-  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+schema: estudo
 skillsScope: project
 
-# Per-artifact rules (optional)
-# Add custom rules for specific artifacts.
-# Example:
-#   rules:
-#     proposal:
-#       - Keep proposals under 500 words
-#       - Always state what is out of scope
-#     tasks:
-#       - Break tasks into chunks of max 2 hours
+context: |
+  Idioma: português do Brasil em tudo o que for escrito ou dito ao aluno.
+  Este repositório é de estudo. O aluno está em transição de carreira e pode
+  nunca ter usado um agente de IA: explique termos novos na primeira vez.
+  Leia perfil/perfil.md para saber de onde ele vem e como prefere aprender.
+  Você roda no computador do aluno (Windows, macOS ou Linux). A prática de Linux
+  acontece no Linux de estudo dele, em máquina virtual ou outro computador, ao
+  qual você não tem acesso: o aluno executa lá e conta o que viu.
+  As regras de docs/adr/ valem sempre. Leia todas antes de começar.
+  O repositório é público: nunca grave senha, telefone, endereço, documento
+  pessoal ou dado de empresa.
 
-# Per-operation guidance (optional)
-# Add advisory guidance for how apply and archive work should be conducted.
-# This is separate from artifact rules above.
-# Example:
-#   operations:
-#     apply:
-#       guidance:
-#         - Keep test summaries concise
-#     archive:
-#       guidance:
-#         - Summarize the archive outcome before finishing
+rules:
+  pergunta:
+    - O quê e o porquê são do aluno. Se ele não disse, pergunte.
+  roteiro:
+    - No máximo 7 passos de estudo, além dos 4 do fechamento.
+
+operations:
+  archive:
+    guidance:
+      - Antes de arquivar, confirme que o documento em estudos/ existe e foi aprovado pelo aluno.

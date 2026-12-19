@@ -1,0 +1,35 @@
+name: entrega
+version: 1
+description: Entregas do aluno que não são estudo, como perfil, plano e LinkedIn.
+
+artifacts:
+  - id: objetivo
+    generates: objetivo.md
+    description: O que será entregue e para quê
+    template: objetivo.md
+    instruction: |
+      Registre o que será entregue, para quê e em qual arquivo. Se o aluno ainda
+      não disse para quê, pergunte antes de escrever.
+    requires: []
+
+  - id: passos
+    generates: passos.md
+    description: Os passos da entrega
+    template: passos.md
+    instruction: |
+      De 3 a 8 passos "- [ ] N.N descrição". O penúltimo é sempre a revisão do
+      aluno e o último é gravar o arquivo aprovado.
+    requires:
+      - objetivo
+
+apply:
+  requires: [passos]
+  tracks: passos.md
+  instruction: |
+    Conduza como uma entrevista: uma pergunta por vez, e as respostas são do
+    aluno. Escreva só o que ele disse. Nunca invente experiência, curso, cargo
+    ou resultado. Mostre o texto pronto e peça aprovação antes de gravar.
+    Siga docs/adr/, em especial a regra sobre dados pessoais.
+    Aparência do site: ofereça duas ou três opções por vez e mostre no site
+    local. Para experimentar, você pode gravar os valores do topo de
+    perfil/aparencia.md; o texto com os motivos só entra depois da aprovação.

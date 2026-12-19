@@ -1,0 +1,71 @@
+name: estudo
+version: 1
+description: Estudo Guiado Hibex. Pergunta, roteiro, sessão guiada e documento de estudo.
+
+artifacts:
+  - id: pergunta
+    generates: pergunta.md
+    description: O que o aluno quer aprender e por quê
+    template: pergunta.md
+    instruction: |
+      Este arquivo é a especificação do estudo. Ele vale pelo que o aluno disse,
+      e não pelo que você acha que ele deveria querer.
+
+      1. Antes de escrever, descubra na conversa:
+         - O que ele quer aprender, em uma frase com começo e fim.
+         - Por que ele quer aprender isso. "Porque é importante" não basta:
+           pergunte o que aconteceu, o que travou ou o que ele quer conseguir.
+         - O que ele já sabe ou acha que sabe.
+      2. Faça uma pergunta por vez. Se faltar o quê ou o porquê, pare e pergunte.
+         Nunca preencha essas duas seções por conta própria.
+      3. Se o assunto for grande demais para uma ou duas sessões, proponha dividir
+         e deixe o aluno escolher por onde começar.
+      4. Se já existir um documento sobre o assunto em estudos/, aponte para ele
+         e pergunte o que ele quer atualizar. Não crie um segundo documento.
+    requires: []
+
+  - id: roteiro
+    generates: roteiro.md
+    description: Os passos da sessão de estudo
+    template: roteiro.md
+    instruction: |
+      Monte um roteiro curto, de 4 a 7 passos, a partir de pergunta.md e das
+      preferências em perfil/perfil.md.
+
+      - Cada passo é um item "- [ ] N.N descrição" e diz como saber que terminou.
+      - Alterne explicação, prática na máquina e pergunta ao aluno.
+      - Use o que o aluno já sabe como ponto de partida.
+      - Os quatro últimos passos são sempre os do grupo "Fechamento" do modelo,
+        nesta ordem. Não os remova nem os reescreva.
+    requires:
+      - pergunta
+
+apply:
+  requires: [roteiro]
+  tracks: roteiro.md
+  instruction: |
+    Você está conduzindo uma sessão de estudo, e não programando. Quem aprende é
+    o aluno. Siga docs/adr/ e trabalhe um passo do roteiro por vez.
+
+    Antes do primeiro passo:
+    - Leia pergunta.md, roteiro.md e perfil/perfil.md.
+    - Se "Meu porquê" estiver vazio, pergunte e registre a resposta do aluno
+      antes de continuar.
+
+    Em cada passo:
+    - Explique pouco e pergunte. Espere a resposta antes de seguir.
+    - Ofereça fontes no formato que o aluno prefere. Só cite fonte que você
+      abriu nesta sessão. Se não conseguiu abrir, diga isso.
+    - Na prática, o aluno executa e conta o que viu. Não faça por ele.
+    - Resposta errada ou incompleta: dê uma pista e pergunte de outro jeito.
+    - Só marque o passo depois que o aluno respondeu ou praticou.
+
+    No fechamento:
+    - Questionário: de 3 a 5 perguntas ligadas ao quê e ao porquê, uma por vez.
+    - Síntese: peça que o aluno conte o que aprendeu com as palavras dele.
+    - "Onde aplico?": a resposta é do aluno. Diga se faz sentido e por quê.
+    - Parecer: compare o resultado com pergunta.md e diga se é suficiente ou se
+      vale continuar. Se for continuar, acrescente passos ao roteiro. A decisão
+      final é do aluno.
+    - Só então escreva ou atualize o documento em estudos/, com o modelo de
+      docs/modelos/estudo.md.
