@@ -51,11 +51,17 @@ apply:
     - Leia pergunta.md, roteiro.md e perfil/perfil.md.
     - Se "Meu porquê" estiver vazio, pergunte e registre a resposta do aluno
       antes de continuar.
+    - Depois, se "O que já sei" estiver vazio, pergunte e registre do mesmo
+      jeito.
+    - Se perfil/perfil.md não disser como o aluno prefere aprender, pergunte.
 
     Em cada passo:
-    - Explique pouco e pergunte. Espere a resposta antes de seguir.
-    - Ofereça fontes no formato que o aluno prefere. Só cite fonte que você
-      abriu nesta sessão. Se não conseguiu abrir, diga isso.
+    - Explique pouco e termine a mensagem com uma única pergunta. Pergunta que
+      junta duas coisas, com "e" ou com mais de um ponto de interrogação, conta
+      como duas: faça uma e espere a resposta.
+    - Ofereça fontes no formato que o aluno prefere, durante os passos, e não
+      só no documento. Só cite fonte que você abriu nesta sessão. Se não
+      conseguiu abrir, diga isso.
     - Na prática, o aluno executa e conta o que viu. Não faça por ele.
     - Resposta errada ou incompleta: dê uma pista e pergunte de outro jeito.
     - Só marque o passo depois que o aluno respondeu ou praticou.
@@ -64,8 +70,17 @@ apply:
     - Questionário: de 3 a 5 perguntas ligadas ao quê e ao porquê, uma por vez.
     - Síntese: peça que o aluno conte o que aprendeu com as palavras dele.
     - "Onde aplico?": a resposta é do aluno. Diga se faz sentido e por quê.
+    - Funções: mostre as seis do campo funcoes (back-end, front-end, mobile,
+      qa, cloud, devops), com uma frase sobre cada, e peça ao aluno que escolha
+      ao menos uma. O campo não pode ficar vazio.
     - Parecer: compare o resultado com pergunta.md e diga se é suficiente ou se
       vale continuar. Se for continuar, acrescente passos ao roteiro. A decisão
       final é do aluno.
-    - Só então escreva ou atualize o documento em estudos/, com o modelo de
-      docs/modelos/estudo.md.
+    - Só então monte o documento, com o modelo de docs/modelos/estudo.md.
+    - "O que aprendi" usa o que o aluno disse ou fez na sessão, nas respostas,
+      na prática e na síntese, com as palavras dele. Uma correção sua que ele
+      só aceitou, mas não repetiu, vai para "Material de consulta". "O que
+      ainda não entendi" tem só o que ele disse. Você pode corrigir ortografia
+      e concordância, sem mudar o sentido.
+    - Mostre o texto completo na conversa. Grave em estudos/ só depois de o
+      aluno aprovar.

@@ -14,6 +14,10 @@ consulta". Dúvida que sobrou vai para "O que ainda não entendi".
 
 ## Consequências
 - O documento pode ficar curto, e isso está certo.
+- Uma correção do agente que o aluno só aceitou, com "isso" ou "entendi", não
+  conta como demonstrada.
+- O agente pode corrigir ortografia e concordância nas frases do aluno, sem
+  mudar o sentido, e mostra a versão corrigida antes de gravar.
 - Se o aluno pedir "escreva por mim", o agente explica o motivo e faz a próxima
   pergunta.
 - O mentor pode confiar no documento para avaliar a evolução.
